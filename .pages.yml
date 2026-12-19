@@ -47,6 +47,24 @@ content:
         sort: date
         order: desc
 
+  - name: notes
+    label: 随笔（无标题）
+    type: collection
+    path: content/notes
+    filename: "{year}-{month}-{day}-{hour}{minute}{second}.md"
+    fields:
+      - name: date
+        type: date
+        default: now
+        hidden: true
+      - name: draft
+        type: boolean
+        default: false
+        hidden: true
+      - name: body
+        label: 正文
+        type: rich-text
+
 settings:
   content:
     merge: true

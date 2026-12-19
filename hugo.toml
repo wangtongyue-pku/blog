@@ -9,3 +9,9 @@ theme = 'PaperMod'
   [params.homeInfoParams]
     Title = 'MyBlog'
     Content = '记录那些没地方说的话。'
+
+[[menu.main]]
+  identifier = "notes"
+  name = "随笔"
+  url = "notes/"
+  weight = 10

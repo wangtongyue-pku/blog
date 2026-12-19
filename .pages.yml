@@ -2,7 +2,7 @@ media:
   - name: images
     label: 图片
     input: static/images
-    output: /images
+    output: /blog/images
 
 content:
   - name: posts
@@ -51,6 +51,7 @@ content:
     label: 随笔（无标题）
     type: collection
     path: content/notes
+    exclude: [_index.md]
     filename: "{year}-{month}-{day}-{hour}{minute}{second}.md"
     fields:
       - name: date
@@ -63,6 +64,10 @@ content:
       - name: body
         label: 正文
         type: rich-text
+        options:
+          format: markdown
+          media: images
+          path: static/images
 
 settings:
   content:

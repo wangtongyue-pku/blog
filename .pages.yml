@@ -55,7 +55,6 @@ content:
     fields:
       - name: date
         type: date
-        default: now
         hidden: true
       - name: draft
         type: boolean
